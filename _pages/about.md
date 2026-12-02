@@ -21,7 +21,7 @@ Hi! I am the founder and CEO of [Moodio](https://www.moodio.art), where we are b
 
 Before Moodio, I did my PhD and postdoc at the Robotics Institute of Carnegie Mellon University, advised by Prof. [Deva Ramanan](https://www.cs.cmu.edu/~deva/) and Prof. [Graham Neubig](https://phontron.com/), working on computer vision and language, multimodal generative models, and creative agents for filmmakers. I did my undergrad in Computer Science and Maths at Cornell University and served as college symbol bearer (top 5 of the college).
 
-**We're hiring!** If you want to build creative agents for AI-native filmmaking with us, reach out at [zhiqiu.lin@moodio.art](mailto:zhiqiu.lin@moodio.art).
+**We're hiring!** If you want to build creative agents for AI-native filmmaking with us, reach out at [hr@moodio.art](mailto:hr@moodio.art).
 
 <!-- My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
 
