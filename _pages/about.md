@@ -17,11 +17,17 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi! I am a final year PhD student at Robotics Institute of Carnegie Mellon University, advised by Prof. [Deva Ramanan](https://www.cs.cmu.edu/~deva/). I did my undergrad in Computer Science and Maths at Cornell University and served as college symbol bearer (top 5 of the college). My current research focuses on computer vision and language, especially evaluating and improving multimodal generative models.
+Hi! I am the founder and CEO of [Moodio](https://www.moodio.art), where we are building multimodal creative agents and environments for filmmaking. I started Moodio as a researcher who wants to study the science of human creativity, and I believe AI should bring more people into the creative process.
+
+Before Moodio, I did my PhD and postdoc at the Robotics Institute of Carnegie Mellon University, advised by Prof. [Deva Ramanan](https://www.cs.cmu.edu/~deva/) and Prof. [Graham Neubig](https://phontron.com/), working on computer vision and language, multimodal generative models, and creative agents for filmmakers. I did my undergrad in Computer Science and Maths at Cornell University and served as college symbol bearer (top 5 of the college).
+
+**We're hiring!** If you want to build creative agents for AI-native filmmaking with us, reach out at [zhiqiu.lin@moodio.art](mailto:zhiqiu.lin@moodio.art).
 
 <!-- My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
 
 # 🔥 News
+- *2026.12*: 🚀 Introducing [Moodio](https://www.moodio.art), the world's first agentic filmmaking environment, where I'm founder and CEO!
+- *2026.06*: Defended my PhD thesis, *Scalable Oversight Across Generative Visual AI: Toward Visual Storytelling for Everyone*. Huge thanks to my advisor [Deva Ramanan](https://www.cs.cmu.edu/~deva/) and my committee [Graham Neubig](https://phontron.com/), Deepak Pathak, and Ali Farhadi!
 - *2026.04*: [CHAI](http://linzhiqiu.github.io/papers/chai) was accepted to CVPR'26 as a **Highlight (Top 3%)**! An 8B model beating GPT-5 and Gemini-3.1-Pro on professional video captioning.
 - *2025.09*: [CameraBench](http://linzhiqiu.github.io/papers/camerabench) was accepted to NeurIPS'25 (Spotlight).
 - *2024.09*: [NaturalBench](http://linzhiqiu.github.io/papers/naturalbench) was accepted to NeurIPS'24.
@@ -224,8 +230,8 @@ Hi! I am a final year PhD student at Robotics Institute of Carnegie Mellon Unive
 <!-- - *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
 
 # 📖 Educations
-- *2020.09 - (now)*, PhD student, Carnegie Mellon University. 
-- *2016.09 - 2020.06*, Undergraduate, Cornell University.
+- *2020.09 - 2026.06*, PhD in Robotics and Postdoc, Carnegie Mellon University (advisors: [Deva Ramanan](https://www.cs.cmu.edu/~deva/) and [Graham Neubig](https://phontron.com/)).
+- *2016.09 - 2020.05*, Bachelor's in Computer Science and Mathematics, Cornell University (summa cum laude).
 
 # 💬 Invited Talks
 - *2026.06-07*, I presented *Scalable Oversight Across Generative Visual AI: Toward Visual Storytelling for Everyone* at [Sooth Labs](https://soothlabs.com/) (thanks [Russ Salakhutdinov](https://www.cs.cmu.edu/~rsalakhu/) for inviting me and [Yaser Sheikh](https://www.cs.cmu.edu/~yaser/) for hosting!) and [Runway](https://runwayml.com/) (thanks [Jimei Yang](https://jimeiyang.github.io/) for inviting me!).
